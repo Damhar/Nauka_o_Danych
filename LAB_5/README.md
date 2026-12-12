@@ -1,2 +1,4 @@
-# LAB_5 – Nauka o danych
-Porównanie Linear, Ridge, Lasso i MLP na Diabetes (442 obserwacje, podział 353/89). Python, R i KNIME (Python Script/scikit-learn). Dane oryginalne i standaryzowane. Najlepsze R²: Python MLP 0,4929. KNIME MLP 0,4842; R MLP po standaryzacji −1,3873. Natywnych modeli KNIME nie wykonano.
+# LAB_5
+1. Python: `py -m pip install notebook scikit-learn pandas numpy scipy matplotlib` i `py -m notebook`. Uruchom wszystkie komórki.
+2. R/RStudio: zainstaluj glmnet, nnet, lmtest; ustaw katalog roboczy na LAB_5 i wykonaj source('Lab5.R'). Sieć R ma jedną warstwę 32 neuronów i skalowany target; porównanie dotyczy implementacji, nie identycznej architektury.
+3. KNIME: zainstaluj KNIME Python Integration. Dodaj dwa CSV Reader (raw_train.csv, raw_test.csv), połącz z Python Script z dwoma portami wejściowymi tabeli. Wklej KNIME_python_node.py, wykonaj i zapisz tabelę przez CSV Writer jako results_KNIME_raw.csv. Powtórz dla scaled_train.csv i scaled_test.csv. Dodaj Linear Regression Learner na treningu (target), Regression Predictor na teście i Numeric Scorer, aby niezależnie sprawdzić regresję liniową. Python Script wykorzystuje scikit-learn wewnątrz KNIME, nie niezależny algorytm natywny. Zapisz workflow i zrzuty wyników. R i KNIME nie zostały uruchomione w środowisku przygotowania projektu.
